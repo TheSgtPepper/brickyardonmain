@@ -1,0 +1,3927 @@
+{
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/white-favicon.webp": {
+  "slug": "202310-white-favicon",
+  "w": 162,
+  "h": 146,
+  "files": {
+   "webp1600": "202310-white-favicon-1600.webp",
+   "fallback": "202310-white-favicon.png"
+  },
+  "pages": [
+   "",
+   "about",
+   "contact-us",
+   "corporate-events",
+   "faq",
+   "inclusions",
+   "photos",
+   "shotgun-ceremony",
+   "the-cullens",
+   "the-magnos",
+   "the-warricks",
+   "venues",
+   "weddings",
+   "ceremony-inspiration",
+   "real-weddings-andrea-trent",
+   "shots"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/white-favicon.webp",
+  "alpha": true
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/4-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-4-the-brickard-on-main-marion-oh",
+  "w": 800,
+  "h": 1202,
+  "files": {
+   "webp1600": "202207-4-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-4-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "4 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/4-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/20-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-20-the-brickard-on-main-marion-oh",
+  "w": 1159,
+  "h": 773,
+  "files": {
+   "webp800": "202207-20-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-20-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-20-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "20 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/20-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/8R7A9317.jpeg": {
+  "slug": "202312-8r7a9317",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-8r7a9317-1600.webp",
+   "fallback": "202312-8r7a9317.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/8R7A9317-scaled.jpeg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/the-knot-2022.png": {
+  "slug": "202310-the-knot-2022",
+  "w": 225,
+  "h": 225,
+  "files": {
+   "webp1600": "202310-the-knot-2022-1600.webp",
+   "fallback": "202310-the-knot-2022.png"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/the-knot-2022.png",
+  "alpha": true
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/weddingwire.webp": {
+  "slug": "202310-weddingwire",
+  "w": 400,
+  "h": 65,
+  "files": {
+   "webp1600": "202310-weddingwire-1600.webp",
+   "fallback": "202310-weddingwire.png"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/weddingwire.webp",
+  "alpha": true
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/theknot-weddings.webp": {
+  "slug": "202310-theknot-weddings",
+  "w": 400,
+  "h": 121,
+  "files": {
+   "webp1600": "202310-theknot-weddings-1600.webp",
+   "fallback": "202310-theknot-weddings.png"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/theknot-weddings.webp",
+  "alpha": true
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/the-columbus-dispatch-logo.png": {
+  "slug": "202310-the-columbus-dispatch-logo",
+  "w": 600,
+  "h": 76,
+  "files": {
+   "webp1600": "202310-the-columbus-dispatch-logo-1600.webp",
+   "fallback": "202310-the-columbus-dispatch-logo.png"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/the-columbus-dispatch-logo.png",
+  "alpha": true
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_238-scaled-e1702185396696.jpg": {
+  "slug": "202312-thewarricks-238-scaled",
+  "w": 1199,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-238-scaled-800.webp",
+   "webp1600": "202312-thewarricks-238-scaled-1600.webp",
+   "fallback": "202312-thewarricks-238-scaled.jpg"
+  },
+  "pages": [
+   "",
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_238-scaled-e1702185396696.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7869_websize.jpg": {
+  "slug": "202312-905a7869-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7869-websize-1600.webp",
+   "fallback": "202312-905a7869-websize.jpg"
+  },
+  "pages": [
+   "",
+   "the-magnos",
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7869_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulbridalparty3.06.21-94.jpg": {
+  "slug": "202312-leahandpaulbridalparty3-06-21-94",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulbridalparty3-06-21-94-800.webp",
+   "webp1600": "202312-leahandpaulbridalparty3-06-21-94-1600.webp",
+   "fallback": "202312-leahandpaulbridalparty3-06-21-94.jpg"
+  },
+  "pages": [
+   "",
+   "the-cullens",
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulbridalparty3.06.21-94-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/3-the-brickard-on-main-marion-OH-e1700677123936.jpg": {
+  "slug": "202207-3-the-brickard-on-main-marion-oh",
+  "w": 1078,
+  "h": 718,
+  "files": {
+   "webp800": "202207-3-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-3-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-3-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "3 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/3-the-brickard-on-main-marion-OH-e1700677123936.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/5-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-5-the-brickyard-on-main-in-marion",
+  "w": 720,
+  "h": 480,
+  "files": {
+   "webp1600": "202310-5-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-5-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "",
+   "inclusions",
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/5-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/2-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-2-the-brickyard-on-main-in-marion",
+  "w": 1060,
+  "h": 706,
+  "files": {
+   "webp800": "202310-2-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-2-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-2-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "",
+   "about",
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/2-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/22-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-22-the-brickard-on-main-marion-oh",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202207-22-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-22-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-22-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "",
+   "venues",
+   "weddings"
+  ],
+  "alt": "22 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/22-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/15-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-15-the-brickard-on-main-marion-oh",
+  "w": 1201,
+  "h": 800,
+  "files": {
+   "webp800": "202207-15-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-15-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-15-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "15 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/15-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/09/34-the-brickard-on-main-marion-OH-e1700677025325.jpg": {
+  "slug": "202209-34-the-brickard-on-main-marion-oh",
+  "w": 1231,
+  "h": 821,
+  "files": {
+   "webp800": "202209-34-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202209-34-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202209-34-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "34 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/09/34-the-brickard-on-main-marion-OH-e1700677025325.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/9-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-9-the-brickyard-on-main-in-marion",
+  "w": 960,
+  "h": 640,
+  "files": {
+   "webp800": "202310-9-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-9-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-9-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/9-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/15-the-brickyard-on-main-in-marion-e1700677071752.webp": {
+  "slug": "202310-15-the-brickyard-on-main-in-marion",
+  "w": 1600,
+  "h": 1067,
+  "files": {
+   "webp800": "202310-15-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-15-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-15-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/15-the-brickyard-on-main-in-marion-e1700677071752.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/11-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-11-the-brickard-on-main-marion-oh",
+  "w": 959,
+  "h": 640,
+  "files": {
+   "webp800": "202207-11-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-11-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-11-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "",
+   "about"
+  ],
+  "alt": "small intimate wedding venues in ohio",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/11-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_295.jpg": {
+  "slug": "202312-thewarricks-295",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-295-800.webp",
+   "webp1600": "202312-thewarricks-295-1600.webp",
+   "fallback": "202312-thewarricks-295.jpg"
+  },
+  "pages": [
+   "",
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_295-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_362.jpg": {
+  "slug": "202312-thewarricks-362",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-362-800.webp",
+   "webp1600": "202312-thewarricks-362-1600.webp",
+   "fallback": "202312-thewarricks-362.jpg"
+  },
+  "pages": [
+   "",
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_362-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_434.jpg": {
+  "slug": "202312-thewarricks-434",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-434-800.webp",
+   "webp1600": "202312-thewarricks-434-1600.webp",
+   "fallback": "202312-thewarricks-434.jpg"
+  },
+  "pages": [
+   "",
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_434-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_521.jpg": {
+  "slug": "202312-thewarricks-521",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-521-800.webp",
+   "webp1600": "202312-thewarricks-521-1600.webp",
+   "fallback": "202312-thewarricks-521.jpg"
+  },
+  "pages": [
+   "",
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_521-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_465.jpg": {
+  "slug": "202312-thewarricks-465",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-465-800.webp",
+   "webp1600": "202312-thewarricks-465-1600.webp",
+   "fallback": "202312-thewarricks-465.jpg"
+  },
+  "pages": [
+   "",
+   "the-warricks",
+   "ceremony-inspiration",
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_465-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_374.jpg": {
+  "slug": "202312-thewarricks-374",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-374-800.webp",
+   "webp1600": "202312-thewarricks-374-1600.webp",
+   "fallback": "202312-thewarricks-374.jpg"
+  },
+  "pages": [
+   "",
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_374-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_454.jpg": {
+  "slug": "202312-thewarricks-454",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-454-800.webp",
+   "webp1600": "202312-thewarricks-454-1600.webp",
+   "fallback": "202312-thewarricks-454.jpg"
+  },
+  "pages": [
+   "",
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_454-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/Urban-501-Styled-Shoot-179-800x533-1.webp": {
+  "slug": "202310-urban-501-styled-shoot-179-800x533-1",
+  "w": 800,
+  "h": 533,
+  "files": {
+   "webp1600": "202310-urban-501-styled-shoot-179-800x533-1-1600.webp",
+   "fallback": "202310-urban-501-styled-shoot-179-800x533-1.jpg"
+  },
+  "pages": [
+   "",
+   "venues"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/Urban-501-Styled-Shoot-179-800x533-1.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2024/02/Mr.Mrs_.Hefner-408.jpg": {
+  "slug": "202402-mr-mrs-hefner-408",
+  "w": 800,
+  "h": 1198,
+  "files": {
+   "webp1600": "202402-mr-mrs-hefner-408-1600.webp",
+   "fallback": "202402-mr-mrs-hefner-408.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2024/02/Mr.Mrs_.Hefner-408.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/Copy-of-Brown-Beige-Aesthetic-Minimalist-Font-Initials-Logo-Email-Signature-10-x-3.5-in.jpg": {
+  "slug": "202312-copy-of-brown-beige-aesthetic-minimalist-font-initials-logo-email-signature-10-x-3-5-in",
+  "w": 1200,
+  "h": 420,
+  "files": {
+   "webp800": "202312-copy-of-brown-beige-aesthetic-minimalist-font-initials-logo-email-signature-10-x-3-5-in-800.webp",
+   "webp1600": "202312-copy-of-brown-beige-aesthetic-minimalist-font-initials-logo-email-signature-10-x-3-5-in-1600.webp",
+   "fallback": "202312-copy-of-brown-beige-aesthetic-minimalist-font-initials-logo-email-signature-10-x-3-5-in.jpg"
+  },
+  "pages": [
+   "",
+   "about",
+   "contact-us",
+   "corporate-events",
+   "faq",
+   "inclusions",
+   "photos",
+   "shotgun-ceremony",
+   "the-cullens",
+   "the-magnos",
+   "the-warricks",
+   "venues",
+   "weddings",
+   "ceremony-inspiration",
+   "real-weddings-andrea-trent",
+   "shots"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/Copy-of-Brown-Beige-Aesthetic-Minimalist-Font-Initials-Logo-Email-Signature-10-x-3.5-in-1200x420.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/3-brickyard-on-main-in-ohio.webp": {
+  "slug": "202310-3-brickyard-on-main-in-ohio",
+  "w": 1440,
+  "h": 1800,
+  "files": {
+   "webp800": "202310-3-brickyard-on-main-in-ohio-800.webp",
+   "webp1600": "202310-3-brickyard-on-main-in-ohio-1600.webp",
+   "fallback": "202310-3-brickyard-on-main-in-ohio.jpg"
+  },
+  "pages": [
+   "",
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/3-brickyard-on-main-in-ohio.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/12-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-12-the-brickyard-on-main-in-marion",
+  "w": 1080,
+  "h": 1350,
+  "files": {
+   "webp800": "202310-12-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-12-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-12-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   ""
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/12-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/5-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-5-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1201,
+  "h": 800,
+  "files": {
+   "webp800": "202206-5-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-5-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-5-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "",
+   "faq"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/5-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/casey-hoffman.jpg": {
+  "slug": "202310-casey-hoffman",
+  "w": 800,
+  "h": 800,
+  "files": {
+   "webp1600": "202310-casey-hoffman-1600.webp",
+   "fallback": "202310-casey-hoffman.jpg"
+  },
+  "pages": [
+   "about"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/casey-hoffman.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/6-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-6-the-brickard-on-main-marion-oh",
+  "w": 800,
+  "h": 1199,
+  "files": {
+   "webp1600": "202207-6-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-6-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "about"
+  ],
+  "alt": "6 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/6-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/7-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-7-the-brickard-on-main-marion-oh",
+  "w": 662,
+  "h": 994,
+  "files": {
+   "webp1600": "202207-7-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-7-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "about"
+  ],
+  "alt": "7 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/7-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/5-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-5-the-brickard-on-main-marion-oh",
+  "w": 959,
+  "h": 639,
+  "files": {
+   "webp800": "202207-5-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-5-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-5-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "about",
+   "corporate-events"
+  ],
+  "alt": "5 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/5-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/9-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-9-the-brickard-on-main-marion-oh",
+  "w": 733,
+  "h": 1099,
+  "files": {
+   "webp1600": "202207-9-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-9-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "about"
+  ],
+  "alt": "9 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/9-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/10-the-brickard-on-main-marion-OH-e1662145776148.jpg": {
+  "slug": "202207-10-the-brickard-on-main-marion-oh",
+  "w": 955,
+  "h": 372,
+  "files": {
+   "webp800": "202207-10-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-10-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-10-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "about"
+  ],
+  "alt": "10 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/10-the-brickard-on-main-marion-OH-e1662145776148.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/5-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-5-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1289,
+  "h": 859,
+  "files": {
+   "webp800": "202208-5-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-5-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-5-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "about",
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "5 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/5-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/13-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-13-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1285,
+  "h": 833,
+  "files": {
+   "webp800": "202208-13-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-13-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-13-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "about",
+   "photos",
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "13 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/13-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/09/33-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202209-33-the-brickard-on-main-marion-oh",
+  "w": 766,
+  "h": 1148,
+  "files": {
+   "webp1600": "202209-33-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202209-33-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "about",
+   "photos"
+  ],
+  "alt": "33 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/09/33-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/0-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-0-the-brickyard-on-main-in-marion",
+  "w": 1600,
+  "h": 1161,
+  "files": {
+   "webp800": "202310-0-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-0-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-0-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "contact-us"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/0-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/30-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-30-the-brickard-on-main-marion-oh",
+  "w": 656,
+  "h": 986,
+  "files": {
+   "webp1600": "202207-30-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-30-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "corporate-events"
+  ],
+  "alt": "30 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/30-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/13-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-13-the-brickyard-on-main-in-marion",
+  "w": 1365,
+  "h": 910,
+  "files": {
+   "webp800": "202310-13-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-13-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-13-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "corporate-events",
+   "inclusions",
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/13-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/16-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-16-the-brickyard-on-main-in-marion",
+  "w": 1016,
+  "h": 678,
+  "files": {
+   "webp800": "202310-16-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-16-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-16-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "corporate-events",
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/16-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/8-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-8-the-brickyard-on-main-in-marion",
+  "w": 1101,
+  "h": 1651,
+  "files": {
+   "webp800": "202310-8-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-8-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-8-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "faq",
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/8-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5200_websize.jpg": {
+  "slug": "202312-905a5200-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5200-websize-1600.webp",
+   "fallback": "202312-905a5200-websize.jpg"
+  },
+  "pages": [
+   "faq",
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5200_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/BY-DOPE.jpg": {
+  "slug": "202312-by-dope",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-by-dope-1600.webp",
+   "fallback": "202312-by-dope.jpg"
+  },
+  "pages": [
+   "faq"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/BY-DOPE.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/7E2F9B28-9A2A-4504-B8D2-579F4A52A54F.jpg": {
+  "slug": "202312-7e2f9b28-9a2a-4504-b8d2-579f4a52a54f",
+  "w": 800,
+  "h": 1120,
+  "files": {
+   "webp1600": "202312-7e2f9b28-9a2a-4504-b8d2-579f4a52a54f-1600.webp",
+   "fallback": "202312-7e2f9b28-9a2a-4504-b8d2-579f4a52a54f.jpg"
+  },
+  "pages": [
+   "faq"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/7E2F9B28-9A2A-4504-B8D2-579F4A52A54F.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/28-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-28-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1000,
+  "h": 648,
+  "files": {
+   "webp800": "202206-28-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-28-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-28-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "faq",
+   "venues",
+   "shots"
+  ],
+  "alt": "28 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/28-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/4-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-4-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 800,
+  "h": 1198,
+  "files": {
+   "webp1600": "202206-4-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-4-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "faq"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/4-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/25-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-25-the-brickard-on-main-marion-oh",
+  "w": 800,
+  "h": 1199,
+  "files": {
+   "webp1600": "202207-25-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-25-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "faq"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/25-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/14-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-14-the-brickard-on-main-marion-oh",
+  "w": 786,
+  "h": 1180,
+  "files": {
+   "webp1600": "202207-14-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-14-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "inclusions"
+  ],
+  "alt": "14 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/14-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/10-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-10-the-brickyard-on-main-in-marion",
+  "w": 1138,
+  "h": 1706,
+  "files": {
+   "webp800": "202310-10-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-10-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-10-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "inclusions",
+   "venues"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/10-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/0-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-0-the-brickard-on-main-marion-oh",
+  "w": 1099,
+  "h": 733,
+  "files": {
+   "webp800": "202207-0-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-0-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-0-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "inclusions",
+   "photos"
+  ],
+  "alt": "0 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/0-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/7-brickyard-on-main-in-ohio.webp": {
+  "slug": "202310-7-brickyard-on-main-in-ohio",
+  "w": 1073,
+  "h": 1343,
+  "files": {
+   "webp800": "202310-7-brickyard-on-main-in-ohio-800.webp",
+   "webp1600": "202310-7-brickyard-on-main-in-ohio-1600.webp",
+   "fallback": "202310-7-brickyard-on-main-in-ohio.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/7-brickyard-on-main-in-ohio.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/6-brickyard-on-main-in-ohio.webp": {
+  "slug": "202310-6-brickyard-on-main-in-ohio",
+  "w": 1600,
+  "h": 2000,
+  "files": {
+   "webp800": "202310-6-brickyard-on-main-in-ohio-800.webp",
+   "webp1600": "202310-6-brickyard-on-main-in-ohio-1600.webp",
+   "fallback": "202310-6-brickyard-on-main-in-ohio.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/6-brickyard-on-main-in-ohio.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/5-brickyard-on-main-in-ohio.webp": {
+  "slug": "202310-5-brickyard-on-main-in-ohio",
+  "w": 1329,
+  "h": 1661,
+  "files": {
+   "webp800": "202310-5-brickyard-on-main-in-ohio-800.webp",
+   "webp1600": "202310-5-brickyard-on-main-in-ohio-1600.webp",
+   "fallback": "202310-5-brickyard-on-main-in-ohio.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/5-brickyard-on-main-in-ohio.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/4-brickyard-on-main-in-ohio.webp": {
+  "slug": "202310-4-brickyard-on-main-in-ohio",
+  "w": 1417,
+  "h": 1771,
+  "files": {
+   "webp800": "202310-4-brickyard-on-main-in-ohio-800.webp",
+   "webp1600": "202310-4-brickyard-on-main-in-ohio-1600.webp",
+   "fallback": "202310-4-brickyard-on-main-in-ohio.jpg"
+  },
+  "pages": [
+   "photos",
+   "weddings"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/4-brickyard-on-main-in-ohio.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/2-brickyard-on-main-in-ohio.webp": {
+  "slug": "202310-2-brickyard-on-main-in-ohio",
+  "w": 1407,
+  "h": 1759,
+  "files": {
+   "webp800": "202310-2-brickyard-on-main-in-ohio-800.webp",
+   "webp1600": "202310-2-brickyard-on-main-in-ohio-1600.webp",
+   "fallback": "202310-2-brickyard-on-main-in-ohio.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/2-brickyard-on-main-in-ohio.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/1-brickyard-on-main-in-ohio.webp": {
+  "slug": "202310-1-brickyard-on-main-in-ohio",
+  "w": 959,
+  "h": 956,
+  "files": {
+   "webp800": "202310-1-brickyard-on-main-in-ohio-800.webp",
+   "webp1600": "202310-1-brickyard-on-main-in-ohio-1600.webp",
+   "fallback": "202310-1-brickyard-on-main-in-ohio.jpg"
+  },
+  "pages": [
+   "photos",
+   "weddings"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/1-brickyard-on-main-in-ohio.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/0-brickyard-on-main-in-ohio.webp": {
+  "slug": "202310-0-brickyard-on-main-in-ohio",
+  "w": 960,
+  "h": 961,
+  "files": {
+   "webp800": "202310-0-brickyard-on-main-in-ohio-800.webp",
+   "webp1600": "202310-0-brickyard-on-main-in-ohio-1600.webp",
+   "fallback": "202310-0-brickyard-on-main-in-ohio.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/0-brickyard-on-main-in-ohio.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/11-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-11-the-brickyard-on-main-in-marion",
+  "w": 1600,
+  "h": 1067,
+  "files": {
+   "webp800": "202310-11-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-11-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-11-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/11-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/29-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-29-the-brickard-on-main-marion-oh",
+  "w": 763,
+  "h": 1144,
+  "files": {
+   "webp1600": "202207-29-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-29-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "photos",
+   "venues"
+  ],
+  "alt": "29 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/29-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/26-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-26-the-brickard-on-main-marion-oh",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202207-26-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-26-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "26 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/26-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/8-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-8-the-brickard-on-main-marion-oh",
+  "w": 1024,
+  "h": 683,
+  "files": {
+   "webp800": "202207-8-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-8-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-8-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "8 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/8-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/12-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-12-the-brickard-on-main-marion-oh",
+  "w": 800,
+  "h": 1199,
+  "files": {
+   "webp1600": "202207-12-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-12-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "12 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/12-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/1-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-1-the-brickard-on-main-marion-oh",
+  "w": 575,
+  "h": 862,
+  "files": {
+   "webp1600": "202207-1-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-1-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "1 the brickard on main marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/1-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/53-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-53-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 645,
+  "h": 967,
+  "files": {
+   "webp1600": "202207-53-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-53-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "53 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/53-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/50-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-50-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1199,
+  "h": 800,
+  "files": {
+   "webp800": "202207-50-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202207-50-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-50-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "unique wedding venues in ohio",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/50-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/51-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-51-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1160,
+  "h": 774,
+  "files": {
+   "webp800": "202207-51-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202207-51-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-51-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "51 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/51-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/46-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-46-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1038,
+  "h": 715,
+  "files": {
+   "webp800": "202207-46-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202207-46-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-46-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "46 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/46-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/26-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-26-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 756,
+  "h": 1327,
+  "files": {
+   "webp1600": "202206-26-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-26-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "photos",
+   "shots"
+  ],
+  "alt": "26 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/26-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/8-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-8-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202206-8-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-8-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "8 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/8-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/6-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-6-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1000,
+  "h": 694,
+  "files": {
+   "webp800": "202206-6-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-6-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-6-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "photos"
+  ],
+  "alt": "6 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/6-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2024/01/Mr.Mrs_.Hefner-389.jpg": {
+  "slug": "202401-mr-mrs-hefner-389",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202401-mr-mrs-hefner-389-1600.webp",
+   "fallback": "202401-mr-mrs-hefner-389.jpg"
+  },
+  "pages": [
+   "shotgun-ceremony"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2024/01/Mr.Mrs_.Hefner-389.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/til-death-do-us-party-6.png": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony23.06.21-24.jpg": {
+  "slug": "202312-leahandpaulceremony23-06-21-24",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulceremony23-06-21-24-800.webp",
+   "webp1600": "202312-leahandpaulceremony23-06-21-24-1600.webp",
+   "fallback": "202312-leahandpaulceremony23-06-21-24.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony23.06.21-24-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/signature-3.jpg": {
+  "slug": "202312-signature-3",
+  "w": 230,
+  "h": 128,
+  "files": {
+   "webp1600": "202312-signature-3-1600.webp",
+   "fallback": "202312-signature-3.jpg"
+  },
+  "pages": [
+   "the-cullens",
+   "the-magnos",
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/signature-3.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulpreceremony3.06.21-257.jpg": {
+  "slug": "202312-leahandpaulpreceremony3-06-21-257",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulpreceremony3-06-21-257-800.webp",
+   "webp1600": "202312-leahandpaulpreceremony3-06-21-257-1600.webp",
+   "fallback": "202312-leahandpaulpreceremony3-06-21-257.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulpreceremony3.06.21-257-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfamily-postceremony3.06.21-14.jpg": {
+  "slug": "202312-leahandpaulfamily-postceremony3-06-21-14",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulfamily-postceremony3-06-21-14-1600.webp",
+   "fallback": "202312-leahandpaulfamily-postceremony3-06-21-14.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfamily-postceremony3.06.21-14-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-164.jpg": {
+  "slug": "202312-leahandpaulportraits3-06-21-164",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulportraits3-06-21-164-1600.webp",
+   "fallback": "202312-leahandpaulportraits3-06-21-164.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-164-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulbridalparty3.06.21-105-1.jpg": {
+  "slug": "202312-leahandpaulbridalparty3-06-21-105-1",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulbridalparty3-06-21-105-1-800.webp",
+   "webp1600": "202312-leahandpaulbridalparty3-06-21-105-1-1600.webp",
+   "fallback": "202312-leahandpaulbridalparty3-06-21-105-1.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulbridalparty3.06.21-105-1-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-188.jpg": {
+  "slug": "202312-leahandpaulreception3-06-21-188",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulreception3-06-21-188-1600.webp",
+   "fallback": "202312-leahandpaulreception3-06-21-188.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-188-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-93.jpg": {
+  "slug": "202312-leahandpaulportraits3-06-21-93",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulportraits3-06-21-93-800.webp",
+   "webp1600": "202312-leahandpaulportraits3-06-21-93-1600.webp",
+   "fallback": "202312-leahandpaulportraits3-06-21-93.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-93-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony23.06.21-23.jpg": {
+  "slug": "202312-leahandpaulceremony23-06-21-23",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulceremony23-06-21-23-800.webp",
+   "webp1600": "202312-leahandpaulceremony23-06-21-23-1600.webp",
+   "fallback": "202312-leahandpaulceremony23-06-21-23.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony23.06.21-23-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-189.jpg": {
+  "slug": "202312-leahandpaulreception3-06-21-189",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulreception3-06-21-189-1600.webp",
+   "fallback": "202312-leahandpaulreception3-06-21-189.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-189-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpauldetailsgettingready3.06.21-241.jpg": {
+  "slug": "202312-leahandpauldetailsgettingready3-06-21-241",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpauldetailsgettingready3-06-21-241-1600.webp",
+   "fallback": "202312-leahandpauldetailsgettingready3-06-21-241.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpauldetailsgettingready3.06.21-241-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulbridalparty3.06.21-94-1.jpg": {
+  "slug": "202312-leahandpaulbridalparty3-06-21-94-1",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulbridalparty3-06-21-94-1-800.webp",
+   "webp1600": "202312-leahandpaulbridalparty3-06-21-94-1-1600.webp",
+   "fallback": "202312-leahandpaulbridalparty3-06-21-94-1.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulbridalparty3.06.21-94-1-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-159.jpg": {
+  "slug": "202312-leahandpaulportraits3-06-21-159",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulportraits3-06-21-159-1600.webp",
+   "fallback": "202312-leahandpaulportraits3-06-21-159.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-159-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-77.jpg": {
+  "slug": "202312-leahandpaulceremony3-06-21-77",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulceremony3-06-21-77-1600.webp",
+   "fallback": "202312-leahandpaulceremony3-06-21-77.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-77-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfirstlook23.06.21-38.jpg": {
+  "slug": "202312-leahandpaulfirstlook23-06-21-38",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulfirstlook23-06-21-38-1600.webp",
+   "fallback": "202312-leahandpaulfirstlook23-06-21-38.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfirstlook23.06.21-38-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-77-1.jpg": {
+  "slug": "202312-leahandpaulceremony3-06-21-77-1",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulceremony3-06-21-77-1-1600.webp",
+   "fallback": "202312-leahandpaulceremony3-06-21-77-1.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-77-1-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-102.jpg": {
+  "slug": "202312-leahandpaulportraits3-06-21-102",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulportraits3-06-21-102-1600.webp",
+   "fallback": "202312-leahandpaulportraits3-06-21-102.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-102-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfirstlook23.06.21-7.jpg": {
+  "slug": "202312-leahandpaulfirstlook23-06-21-7",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulfirstlook23-06-21-7-1600.webp",
+   "fallback": "202312-leahandpaulfirstlook23-06-21-7.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfirstlook23.06.21-7-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-120.jpg": {
+  "slug": "202312-leahandpaulreception3-06-21-120",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulreception3-06-21-120-800.webp",
+   "webp1600": "202312-leahandpaulreception3-06-21-120-1600.webp",
+   "fallback": "202312-leahandpaulreception3-06-21-120.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-120-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-192.jpg": {
+  "slug": "202312-leahandpaulreception3-06-21-192",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulreception3-06-21-192-800.webp",
+   "webp1600": "202312-leahandpaulreception3-06-21-192-1600.webp",
+   "fallback": "202312-leahandpaulreception3-06-21-192.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-192-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-145.jpg": {
+  "slug": "202312-leahandpaulceremony3-06-21-145",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulceremony3-06-21-145-1600.webp",
+   "fallback": "202312-leahandpaulceremony3-06-21-145.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-145-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfirstlook3.06.21-97.jpg": {
+  "slug": "202312-leahandpaulfirstlook3-06-21-97",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulfirstlook3-06-21-97-800.webp",
+   "webp1600": "202312-leahandpaulfirstlook3-06-21-97-1600.webp",
+   "fallback": "202312-leahandpaulfirstlook3-06-21-97.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfirstlook3.06.21-97-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-50.jpg": {
+  "slug": "202312-leahandpaulceremony3-06-21-50",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulceremony3-06-21-50-1600.webp",
+   "fallback": "202312-leahandpaulceremony3-06-21-50.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-50-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-106.jpg": {
+  "slug": "202312-leahandpaulportraits3-06-21-106",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulportraits3-06-21-106-800.webp",
+   "webp1600": "202312-leahandpaulportraits3-06-21-106-1600.webp",
+   "fallback": "202312-leahandpaulportraits3-06-21-106.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-106.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulpreceremony3.06.21-239.jpg": {
+  "slug": "202312-leahandpaulpreceremony3-06-21-239",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulpreceremony3-06-21-239-800.webp",
+   "webp1600": "202312-leahandpaulpreceremony3-06-21-239-1600.webp",
+   "fallback": "202312-leahandpaulpreceremony3-06-21-239.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulpreceremony3.06.21-239-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreceptiondancing3.06.21-125.jpg": {
+  "slug": "202312-leahandpaulreceptiondancing3-06-21-125",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulreceptiondancing3-06-21-125-800.webp",
+   "webp1600": "202312-leahandpaulreceptiondancing3-06-21-125-1600.webp",
+   "fallback": "202312-leahandpaulreceptiondancing3-06-21-125.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreceptiondancing3.06.21-125-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony23.06.21-1.jpg": {
+  "slug": "202312-leahandpaulceremony23-06-21-1",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulceremony23-06-21-1-800.webp",
+   "webp1600": "202312-leahandpaulceremony23-06-21-1-1600.webp",
+   "fallback": "202312-leahandpaulceremony23-06-21-1.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony23.06.21-1-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-188.jpg": {
+  "slug": "202312-leahandpaulceremony3-06-21-188",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulceremony3-06-21-188-1600.webp",
+   "fallback": "202312-leahandpaulceremony3-06-21-188.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-188-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-104.jpg": {
+  "slug": "202312-leahandpaulportraits3-06-21-104",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulportraits3-06-21-104-800.webp",
+   "webp1600": "202312-leahandpaulportraits3-06-21-104-1600.webp",
+   "fallback": "202312-leahandpaulportraits3-06-21-104.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-104-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-131.jpg": {
+  "slug": "202312-leahandpaulreception3-06-21-131",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulreception3-06-21-131-800.webp",
+   "webp1600": "202312-leahandpaulreception3-06-21-131-1600.webp",
+   "fallback": "202312-leahandpaulreception3-06-21-131.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-131-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-128.jpg": {
+  "slug": "202312-leahandpaulceremony3-06-21-128",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulceremony3-06-21-128-1600.webp",
+   "fallback": "202312-leahandpaulceremony3-06-21-128.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-128-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulpreceremony23.06.21-109.jpg": {
+  "slug": "202312-leahandpaulpreceremony23-06-21-109",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulpreceremony23-06-21-109-1600.webp",
+   "fallback": "202312-leahandpaulpreceremony23-06-21-109.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulpreceremony23.06.21-109-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-50-1.jpg": {
+  "slug": "202312-leahandpaulceremony3-06-21-50-1",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulceremony3-06-21-50-1-1600.webp",
+   "fallback": "202312-leahandpaulceremony3-06-21-50-1.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-50-1-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfirstlook3.06.21-327.jpg": {
+  "slug": "202312-leahandpaulfirstlook3-06-21-327",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulfirstlook3-06-21-327-1600.webp",
+   "fallback": "202312-leahandpaulfirstlook3-06-21-327.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulfirstlook3.06.21-327-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-103.jpg": {
+  "slug": "202312-leahandpaulreception3-06-21-103",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulreception3-06-21-103-800.webp",
+   "webp1600": "202312-leahandpaulreception3-06-21-103-1600.webp",
+   "fallback": "202312-leahandpaulreception3-06-21-103.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulreception3.06.21-103-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulendofnight3.06.21-5.jpg": {
+  "slug": "202312-leahandpaulendofnight3-06-21-5",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulendofnight3-06-21-5-800.webp",
+   "webp1600": "202312-leahandpaulendofnight3-06-21-5-1600.webp",
+   "fallback": "202312-leahandpaulendofnight3-06-21-5.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulendofnight3.06.21-5-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-128-1.jpg": {
+  "slug": "202312-leahandpaulceremony3-06-21-128-1",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulceremony3-06-21-128-1-1600.webp",
+   "fallback": "202312-leahandpaulceremony3-06-21-128-1.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulceremony3.06.21-128-1-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpauldetailsgettingready3.06.21-229.jpg": {
+  "slug": "202312-leahandpauldetailsgettingready3-06-21-229",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpauldetailsgettingready3-06-21-229-1600.webp",
+   "fallback": "202312-leahandpauldetailsgettingready3-06-21-229.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpauldetailsgettingready3.06.21-229-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-142.jpg": {
+  "slug": "202312-leahandpaulportraits3-06-21-142",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpaulportraits3-06-21-142-1600.webp",
+   "fallback": "202312-leahandpaulportraits3-06-21-142.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulportraits3.06.21-142-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpauldetailsgettingready3.06.21-45.jpg": {
+  "slug": "202312-leahandpauldetailsgettingready3-06-21-45",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-leahandpauldetailsgettingready3-06-21-45-1600.webp",
+   "fallback": "202312-leahandpauldetailsgettingready3-06-21-45.jpg"
+  },
+  "pages": [
+   "the-cullens"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpauldetailsgettingready3.06.21-45-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/DSC09135_websize.jpg": {
+  "slug": "202312-dsc09135-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-dsc09135-websize-1600.webp",
+   "fallback": "202312-dsc09135-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/DSC09135_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/til-death-do-us-party-5.jpg": {
+  "slug": "202312-til-death-do-us-party-5",
+  "w": 900,
+  "h": 225,
+  "files": {
+   "webp1600": "202312-til-death-do-us-party-5-1600.webp",
+   "fallback": "202312-til-death-do-us-party-5.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/til-death-do-us-party-5.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5129_websize.jpg": {
+  "slug": "202312-905a5129-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-905a5129-websize-800.webp",
+   "webp1600": "202312-905a5129-websize-1600.webp",
+   "fallback": "202312-905a5129-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5129_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6144_websize.jpg": {
+  "slug": "202312-905a6144-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-905a6144-websize-800.webp",
+   "webp1600": "202312-905a6144-websize-1600.webp",
+   "fallback": "202312-905a6144-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6144_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6334_websize-e1701631958997.jpg": {
+  "slug": "202312-905a6334-websize",
+  "w": 1066,
+  "h": 509,
+  "files": {
+   "webp800": "202312-905a6334-websize-800.webp",
+   "webp1600": "202312-905a6334-websize-1600.webp",
+   "fallback": "202312-905a6334-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6334_websize-e1701631958997.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8725_websize.jpg": {
+  "slug": "202312-905a8725-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-905a8725-websize-800.webp",
+   "webp1600": "202312-905a8725-websize-1600.webp",
+   "fallback": "202312-905a8725-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8725_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8044_websize.jpg": {
+  "slug": "202312-905a8044-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a8044-websize-1600.webp",
+   "fallback": "202312-905a8044-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8044_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8358_websize.jpg": {
+  "slug": "202312-905a8358-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a8358-websize-1600.webp",
+   "fallback": "202312-905a8358-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8358_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5628_websize.jpg": {
+  "slug": "202312-905a5628-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5628-websize-1600.webp",
+   "fallback": "202312-905a5628-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5628_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4834_websize.jpg": {
+  "slug": "202312-905a4834-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-905a4834-websize-800.webp",
+   "webp1600": "202312-905a4834-websize-1600.webp",
+   "fallback": "202312-905a4834-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4834_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5279_websize.jpg": {
+  "slug": "202312-905a5279-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5279-websize-1600.webp",
+   "fallback": "202312-905a5279-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5279_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7915_websize.jpg": {
+  "slug": "202312-905a7915-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7915-websize-1600.webp",
+   "fallback": "202312-905a7915-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7915_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6234_websize.jpg": {
+  "slug": "202312-905a6234-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-905a6234-websize-800.webp",
+   "webp1600": "202312-905a6234-websize-1600.webp",
+   "fallback": "202312-905a6234-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6234_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7945_websize.jpg": {
+  "slug": "202312-905a7945-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7945-websize-1600.webp",
+   "fallback": "202312-905a7945-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7945_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6404_websize.jpg": {
+  "slug": "202312-905a6404-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a6404-websize-1600.webp",
+   "fallback": "202312-905a6404-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6404_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5839_websize.jpg": {
+  "slug": "202312-905a5839-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5839-websize-1600.webp",
+   "fallback": "202312-905a5839-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5839_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/2B1A8536_websize.jpg": {
+  "slug": "202312-2b1a8536-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-2b1a8536-websize-800.webp",
+   "webp1600": "202312-2b1a8536-websize-1600.webp",
+   "fallback": "202312-2b1a8536-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/2B1A8536_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5929_websize.jpg": {
+  "slug": "202312-905a5929-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-905a5929-websize-800.webp",
+   "webp1600": "202312-905a5929-websize-1600.webp",
+   "fallback": "202312-905a5929-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5929_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5496_websize.jpg": {
+  "slug": "202312-905a5496-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5496-websize-1600.webp",
+   "fallback": "202312-905a5496-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5496_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7534_websize.jpg": {
+  "slug": "202312-905a7534-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7534-websize-1600.webp",
+   "fallback": "202312-905a7534-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7534_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5525_websize.jpg": {
+  "slug": "202312-905a5525-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5525-websize-1600.webp",
+   "fallback": "202312-905a5525-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5525_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4314_websize.jpg": {
+  "slug": "202312-905a4314-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a4314-websize-1600.webp",
+   "fallback": "202312-905a4314-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4314_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5590_websize.jpg": {
+  "slug": "202312-905a5590-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5590-websize-1600.webp",
+   "fallback": "202312-905a5590-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5590_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8819_websize.jpg": {
+  "slug": "202312-905a8819-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a8819-websize-1600.webp",
+   "fallback": "202312-905a8819-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8819_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7138_websize.jpg": {
+  "slug": "202312-905a7138-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7138-websize-1600.webp",
+   "fallback": "202312-905a7138-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7138_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7577_websize.jpg": {
+  "slug": "202312-905a7577-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7577-websize-1600.webp",
+   "fallback": "202312-905a7577-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7577_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8746_websize.jpg": {
+  "slug": "202312-905a8746-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a8746-websize-1600.webp",
+   "fallback": "202312-905a8746-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8746_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5004_websize.jpg": {
+  "slug": "202312-905a5004-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5004-websize-1600.webp",
+   "fallback": "202312-905a5004-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5004_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7689_websize.jpg": {
+  "slug": "202312-905a7689-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7689-websize-1600.webp",
+   "fallback": "202312-905a7689-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7689_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8104_websize.jpg": {
+  "slug": "202312-905a8104-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-905a8104-websize-800.webp",
+   "webp1600": "202312-905a8104-websize-1600.webp",
+   "fallback": "202312-905a8104-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8104_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7965_websize.jpg": {
+  "slug": "202312-905a7965-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7965-websize-1600.webp",
+   "fallback": "202312-905a7965-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7965_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7125_websize.jpg": {
+  "slug": "202312-905a7125-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7125-websize-1600.webp",
+   "fallback": "202312-905a7125-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7125_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8049_websize.jpg": {
+  "slug": "202312-905a8049-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a8049-websize-1600.webp",
+   "fallback": "202312-905a8049-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8049_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7564_websize.jpg": {
+  "slug": "202312-905a7564-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7564-websize-1600.webp",
+   "fallback": "202312-905a7564-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7564_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4764_websize.jpg": {
+  "slug": "202312-905a4764-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a4764-websize-1600.webp",
+   "fallback": "202312-905a4764-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4764_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8389_websize.jpg": {
+  "slug": "202312-905a8389-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a8389-websize-1600.webp",
+   "fallback": "202312-905a8389-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8389_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5224_websize.jpg": {
+  "slug": "202312-905a5224-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5224-websize-1600.webp",
+   "fallback": "202312-905a5224-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5224_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5566_websize.jpg": {
+  "slug": "202312-905a5566-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5566-websize-1600.webp",
+   "fallback": "202312-905a5566-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5566_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7703_websize.jpg": {
+  "slug": "202312-905a7703-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7703-websize-1600.webp",
+   "fallback": "202312-905a7703-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7703_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4754_websize.jpg": {
+  "slug": "202312-905a4754-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a4754-websize-1600.webp",
+   "fallback": "202312-905a4754-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4754_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6069_websize.jpg": {
+  "slug": "202312-905a6069-websize",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-905a6069-websize-800.webp",
+   "webp1600": "202312-905a6069-websize-1600.webp",
+   "fallback": "202312-905a6069-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A6069_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7067_websize-e1701631895807.jpg": {
+  "slug": "202312-905a7067-websize",
+  "w": 1066,
+  "h": 781,
+  "files": {
+   "webp800": "202312-905a7067-websize-800.webp",
+   "webp1600": "202312-905a7067-websize-1600.webp",
+   "fallback": "202312-905a7067-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7067_websize-e1701631895807.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5379_websize.jpg": {
+  "slug": "202312-905a5379-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a5379-websize-1600.webp",
+   "fallback": "202312-905a5379-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A5379_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4779_websize.jpg": {
+  "slug": "202312-905a4779-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a4779-websize-1600.webp",
+   "fallback": "202312-905a4779-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4779_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4689_websize.jpg": {
+  "slug": "202312-905a4689-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a4689-websize-1600.webp",
+   "fallback": "202312-905a4689-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A4689_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8399_websize.jpg": {
+  "slug": "202312-905a8399-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a8399-websize-1600.webp",
+   "fallback": "202312-905a8399-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8399_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7659_websize.jpg": {
+  "slug": "202312-905a7659-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a7659-websize-1600.webp",
+   "fallback": "202312-905a7659-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A7659_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8384_websize.jpg": {
+  "slug": "202312-905a8384-websize",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-905a8384-websize-1600.webp",
+   "fallback": "202312-905a8384-websize.jpg"
+  },
+  "pages": [
+   "the-magnos"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/905A8384_websize.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/Screen-Shot-2023-12-05-at-3.02.40-PM.jpg": {
+  "slug": "202312-screen-shot-2023-12-05-at-3-02-40-pm",
+  "w": 800,
+  "h": 1149,
+  "files": {
+   "webp1600": "202312-screen-shot-2023-12-05-at-3-02-40-pm-1600.webp",
+   "fallback": "202312-screen-shot-2023-12-05-at-3-02-40-pm.jpg"
+  },
+  "pages": [
+   "the-warricks"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/Screen-Shot-2023-12-05-at-3.02.40-PM.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/Screen-Shot-2023-12-05-at-3.06.56-PM.jpg": {
+  "slug": "202312-screen-shot-2023-12-05-at-3-06-56-pm",
+  "w": 1600,
+  "h": 740,
+  "files": {
+   "webp800": "202312-screen-shot-2023-12-05-at-3-06-56-pm-800.webp",
+   "webp1600": "202312-screen-shot-2023-12-05-at-3-06-56-pm-1600.webp",
+   "fallback": "202312-screen-shot-2023-12-05-at-3-06-56-pm.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/Screen-Shot-2023-12-05-at-3.06.56-PM.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/Screen-Shot-2023-12-05-at-3.15.11-PM.jpg": {
+  "slug": "202312-screen-shot-2023-12-05-at-3-15-11-pm",
+  "w": 1600,
+  "h": 614,
+  "files": {
+   "webp800": "202312-screen-shot-2023-12-05-at-3-15-11-pm-800.webp",
+   "webp1600": "202312-screen-shot-2023-12-05-at-3-15-11-pm-1600.webp",
+   "fallback": "202312-screen-shot-2023-12-05-at-3-15-11-pm.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/Screen-Shot-2023-12-05-at-3.15.11-PM.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_508.jpg": {
+  "slug": "202312-thewarricks-508",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-thewarricks-508-1600.webp",
+   "fallback": "202312-thewarricks-508.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_508-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_511.jpg": {
+  "slug": "202312-thewarricks-511",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-511-800.webp",
+   "webp1600": "202312-thewarricks-511-1600.webp",
+   "fallback": "202312-thewarricks-511.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_511-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_294.jpg": {
+  "slug": "202312-thewarricks-294",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-294-800.webp",
+   "webp1600": "202312-thewarricks-294-1600.webp",
+   "fallback": "202312-thewarricks-294.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_294-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_309.jpg": {
+  "slug": "202312-thewarricks-309",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-thewarricks-309-1600.webp",
+   "fallback": "202312-thewarricks-309.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_309-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_6.jpg": {
+  "slug": "202312-thewarricks-6",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-thewarricks-6-1600.webp",
+   "fallback": "202312-thewarricks-6.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_6-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_251.jpg": {
+  "slug": "202312-thewarricks-251",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-thewarricks-251-1600.webp",
+   "fallback": "202312-thewarricks-251.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_251-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_413.jpg": {
+  "slug": "202312-thewarricks-413",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-thewarricks-413-1600.webp",
+   "fallback": "202312-thewarricks-413.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_413-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_504.jpg": {
+  "slug": "202312-thewarricks-504",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-thewarricks-504-1600.webp",
+   "fallback": "202312-thewarricks-504.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_504-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_421.jpg": {
+  "slug": "202312-thewarricks-421",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-thewarricks-421-1600.webp",
+   "fallback": "202312-thewarricks-421.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_421-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_380.jpg": {
+  "slug": "202312-thewarricks-380",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-thewarricks-380-800.webp",
+   "webp1600": "202312-thewarricks-380-1600.webp",
+   "fallback": "202312-thewarricks-380.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_380-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_260.jpg": {
+  "slug": "202312-thewarricks-260",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202312-thewarricks-260-1600.webp",
+   "fallback": "202312-thewarricks-260.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/thewarricks_260-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/Screen-Shot-2023-12-05-at-3.21.42-PM.jpg": {
+  "slug": "202312-screen-shot-2023-12-05-at-3-21-42-pm",
+  "w": 1208,
+  "h": 800,
+  "files": {
+   "webp800": "202312-screen-shot-2023-12-05-at-3-21-42-pm-800.webp",
+   "webp1600": "202312-screen-shot-2023-12-05-at-3-21-42-pm-1600.webp",
+   "fallback": "202312-screen-shot-2023-12-05-at-3-21-42-pm.jpg"
+  },
+  "pages": [
+   "the-warricks",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/Screen-Shot-2023-12-05-at-3.21.42-PM.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/Urban-501-Styled-Shoot-142-800x1200-1.webp": {
+  "slug": "202310-urban-501-styled-shoot-142-800x1200-1",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202310-urban-501-styled-shoot-142-800x1200-1-1600.webp",
+   "fallback": "202310-urban-501-styled-shoot-142-800x1200-1.jpg"
+  },
+  "pages": [
+   "venues"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/Urban-501-Styled-Shoot-142-800x1200-1.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2024/07/IMG_7994.jpeg": {
+  "slug": "202407-img-7994",
+  "w": 1067,
+  "h": 800,
+  "files": {
+   "webp800": "202407-img-7994-800.webp",
+   "webp1600": "202407-img-7994-1600.webp",
+   "fallback": "202407-img-7994.jpg"
+  },
+  "pages": [
+   "venues"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2024/07/IMG_7994-scaled.jpeg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2024/07/Mr.Mrs_.Hefner-680.jpg": {
+  "slug": "202407-mr-mrs-hefner-680",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202407-mr-mrs-hefner-680-1600.webp",
+   "fallback": "202407-mr-mrs-hefner-680.jpg"
+  },
+  "pages": [
+   "venues"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2024/07/Mr.Mrs_.Hefner-680.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2024/07/IMG_7890.jpeg": {
+  "slug": "202407-img-7890",
+  "w": 1024,
+  "h": 768,
+  "files": {
+   "webp800": "202407-img-7890-800.webp",
+   "webp1600": "202407-img-7890-1600.webp",
+   "fallback": "202407-img-7890.jpg"
+  },
+  "pages": [
+   "venues"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2024/07/IMG_7890-1024x768.jpeg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/urbancourtyard1-800x1000-1.webp": {
+  "slug": "202310-urbancourtyard1-800x1000-1",
+  "w": 800,
+  "h": 1000,
+  "files": {
+   "webp1600": "202310-urbancourtyard1-800x1000-1-1600.webp",
+   "fallback": "202310-urbancourtyard1-800x1000-1.jpg"
+  },
+  "pages": [
+   "venues"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/urbancourtyard1-800x1000-1.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/29-the-brickard-on-main-marion-OH-2.jpg": {
+  "slug": "202312-29-the-brickard-on-main-marion-oh-2",
+  "w": 763,
+  "h": 1144,
+  "files": {
+   "webp1600": "202312-29-the-brickard-on-main-marion-oh-2-1600.webp",
+   "fallback": "202312-29-the-brickard-on-main-marion-oh-2.jpg"
+  },
+  "pages": [
+   "weddings"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/29-the-brickard-on-main-marion-OH-2.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/9-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-9-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1082,
+  "h": 722,
+  "files": {
+   "webp800": "202206-9-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-9-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-9-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "weddings"
+  ],
+  "alt": "9 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/9-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/DSC_2793.jpg": {
+  "slug": "202312-dsc-2793",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-dsc-2793-800.webp",
+   "webp1600": "202312-dsc-2793-1600.webp",
+   "fallback": "202312-dsc-2793.jpg"
+  },
+  "pages": [
+   "weddings",
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/DSC_2793-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/4-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-4-the-brickyard-on-main-in-marion",
+  "w": 513,
+  "h": 770,
+  "files": {
+   "webp1600": "202310-4-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-4-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "weddings"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/4-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/14-the-brickyard-on-main-in-marion.webp": {
+  "slug": "202310-14-the-brickyard-on-main-in-marion",
+  "w": 1600,
+  "h": 1067,
+  "files": {
+   "webp800": "202310-14-the-brickyard-on-main-in-marion-800.webp",
+   "webp1600": "202310-14-the-brickyard-on-main-in-marion-1600.webp",
+   "fallback": "202310-14-the-brickyard-on-main-in-marion.jpg"
+  },
+  "pages": [
+   "weddings"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/14-the-brickyard-on-main-in-marion.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/DSC_2777-1.jpg": {
+  "slug": "202312-dsc-2777-1",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-dsc-2777-1-800.webp",
+   "webp1600": "202312-dsc-2777-1-1600.webp",
+   "fallback": "202312-dsc-2777-1.jpg"
+  },
+  "pages": [
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/DSC_2777-1-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/E8A6720-1.jpg": {
+  "slug": "202312-e8a6720-1",
+  "w": 1024,
+  "h": 683,
+  "files": {
+   "webp800": "202312-e8a6720-1-800.webp",
+   "webp1600": "202312-e8a6720-1-1600.webp",
+   "fallback": "202312-e8a6720-1.jpg"
+  },
+  "pages": [
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/E8A6720-1.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/8R7A3688.jpg": {
+  "slug": "202312-8r7a3688",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-8r7a3688-800.webp",
+   "webp1600": "202312-8r7a3688-1600.webp",
+   "fallback": "202312-8r7a3688.jpg"
+  },
+  "pages": [
+   "ceremony-inspiration"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/8R7A3688-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/2-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-2-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1111,
+  "h": 833,
+  "files": {
+   "webp800": "202208-2-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-2-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-2-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "2 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/2-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/3-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-3-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1309,
+  "h": 982,
+  "files": {
+   "webp800": "202208-3-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-3-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-3-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "3 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/3-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/4-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-4-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1304,
+  "h": 1002,
+  "files": {
+   "webp800": "202208-4-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-4-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-4-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "4 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/4-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/6-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-6-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 996,
+  "h": 664,
+  "files": {
+   "webp800": "202208-6-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-6-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-6-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "Industrial chic New Albany wedding venue",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/6-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/7-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-7-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1192,
+  "h": 773,
+  "files": {
+   "webp800": "202208-7-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-7-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-7-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "7 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/7-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/8-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-8-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1024,
+  "h": 768,
+  "files": {
+   "webp800": "202208-8-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-8-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-8-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "8 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/8-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/9-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent-e1665882655789.jpg": {
+  "slug": "202208-9-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1085,
+  "h": 501,
+  "files": {
+   "webp800": "202208-9-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-9-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-9-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "happy wedding party new albany wedding venue",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/9-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent-e1665882655789.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/10-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-10-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 988,
+  "h": 658,
+  "files": {
+   "webp800": "202208-10-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-10-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-10-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "10 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/10-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/11-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-11-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1217,
+  "h": 939,
+  "files": {
+   "webp800": "202208-11-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-11-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-11-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "11 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/11-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/12-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-12-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1267,
+  "h": 822,
+  "files": {
+   "webp800": "202208-12-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-12-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-12-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "12 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/12-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/14-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-14-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1229,
+  "h": 819,
+  "files": {
+   "webp800": "202208-14-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-14-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-14-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "14 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/14-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/16-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-16-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1299,
+  "h": 866,
+  "files": {
+   "webp800": "202208-16-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-16-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-16-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "16 The Brickyard on Main Wedding Venue Real Weddings Andrea and Trent",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/16-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulbridalparty3.06.21-105.jpg": {
+  "slug": "202312-leahandpaulbridalparty3-06-21-105",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202312-leahandpaulbridalparty3-06-21-105-800.webp",
+   "webp1600": "202312-leahandpaulbridalparty3-06-21-105-1600.webp",
+   "fallback": "202312-leahandpaulbridalparty3-06-21-105.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/leahandpaulbridalparty3.06.21-105-scaled.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/2-The-Union-Event-Venue-in-Marion-OH.jpg": {
+  "slug": "202310-2-the-union-event-venue-in-marion-oh",
+  "w": 500,
+  "h": 637,
+  "files": {
+   "webp1600": "202310-2-the-union-event-venue-in-marion-oh-1600.webp",
+   "fallback": "202310-2-the-union-event-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/2-The-Union-Event-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/1-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg": {
+  "slug": "202208-1-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent",
+  "w": 1450,
+  "h": 967,
+  "files": {
+   "webp800": "202208-1-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-800.webp",
+   "webp1600": "202208-1-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent-1600.webp",
+   "fallback": "202208-1-the-brickyard-on-main-wedding-venue-real-weddings-andrea-and-trent.jpg"
+  },
+  "pages": [
+   "real-weddings-andrea-trent"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/1-The-Brickyard-on-Main-Wedding-Venue-Real-Weddings-Andrea-and-Trent.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/38-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-38-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 693,
+  "h": 520,
+  "files": {
+   "webp1600": "202206-38-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-38-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "38 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/38-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/33-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-33-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 921,
+  "h": 691,
+  "files": {
+   "webp800": "202206-33-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-33-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-33-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "33 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/33-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/34-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-34-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 668,
+  "h": 891,
+  "files": {
+   "webp1600": "202206-34-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-34-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "34 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/34-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/35-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-35-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 679,
+  "h": 905,
+  "files": {
+   "webp1600": "202206-35-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-35-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "35 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/35-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/36-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-36-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 764,
+  "h": 1018,
+  "files": {
+   "webp1600": "202206-36-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-36-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "36 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/36-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/37-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-37-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 662,
+  "h": 882,
+  "files": {
+   "webp1600": "202206-37-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-37-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "37 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/37-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/30-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-30-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 579,
+  "h": 772,
+  "files": {
+   "webp1600": "202206-30-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-30-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "30 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/30-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/31-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-31-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 725,
+  "h": 543,
+  "files": {
+   "webp1600": "202206-31-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-31-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "31 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/31-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/29-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-29-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 815,
+  "h": 611,
+  "files": {
+   "webp1600": "202206-29-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-29-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "29 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/29-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/32-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-32-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 754,
+  "h": 565,
+  "files": {
+   "webp1600": "202206-32-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-32-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "32 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/32-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/39-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-39-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 700,
+  "h": 467,
+  "files": {
+   "webp1600": "202206-39-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-39-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "39 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/39-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/27-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-27-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1000,
+  "h": 667,
+  "files": {
+   "webp800": "202206-27-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-27-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-27-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "shots"
+  ],
+  "alt": "27 The Brickyard on Main Wedding Venue in Marion OH",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/27-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/brickyardlogowhite-e1655586249558.png": {
+  "error": "HTTP Error 403: Forbidden"
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/cropped-brickyardlogoblack.png": {
+  "slug": "202206-cropped-brickyardlogoblack",
+  "w": 512,
+  "h": 512,
+  "files": {
+   "webp1600": "202206-cropped-brickyardlogoblack-1600.webp",
+   "fallback": "202206-cropped-brickyardlogoblack.png"
+  },
+  "pages": [
+   "brand"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/cropped-brickyardlogoblack.png",
+  "alpha": true
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/21-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-21-the-brickard-on-main-marion-oh",
+  "w": 1118,
+  "h": 746,
+  "files": {
+   "webp800": "202207-21-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-21-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-21-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/21-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/24-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-24-the-brickard-on-main-marion-oh",
+  "w": 777,
+  "h": 1165,
+  "files": {
+   "webp1600": "202207-24-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-24-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/24-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/7-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH-e1655608397891.jpg": {
+  "slug": "202206-7-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 816,
+  "h": 544,
+  "files": {
+   "webp1600": "202206-7-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-7-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/7-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH-e1655608397891.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/2-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-2-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202206-2-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-2-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-2-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/2-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/1-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-1-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1200,
+  "h": 800,
+  "files": {
+   "webp800": "202206-1-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-1-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-1-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/1-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/11-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-11-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1088,
+  "h": 725,
+  "files": {
+   "webp800": "202206-11-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-11-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-11-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/11-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/63-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-63-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1128,
+  "h": 752,
+  "files": {
+   "webp800": "202207-63-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202207-63-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-63-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/63-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/216.jpg": {
+  "error": "pending"
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/10/Urban-501-Styled-Shoot-211-e1689218567125-800x800-1.webp": {
+  "slug": "202310-urban-501-styled-shoot-211-e1689218567125-800x800-1",
+  "w": 800,
+  "h": 800,
+  "files": {
+   "webp1600": "202310-urban-501-styled-shoot-211-e1689218567125-800x800-1-1600.webp",
+   "fallback": "202310-urban-501-styled-shoot-211-e1689218567125-800x800-1.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/10/Urban-501-Styled-Shoot-211-e1689218567125-800x800-1.webp",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/69-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-69-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 800,
+  "h": 1199,
+  "files": {
+   "webp1600": "202207-69-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-69-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/69-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/3-The-Union-Event-Venue-in-Marion-OH.jpeg": {
+  "slug": "202206-3-the-union-event-venue-in-marion-oh",
+  "w": 500,
+  "h": 334,
+  "files": {
+   "webp1600": "202206-3-the-union-event-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-3-the-union-event-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/3-The-Union-Event-Venue-in-Marion-OH.jpeg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/2-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-2-the-brickard-on-main-marion-oh",
+  "w": 713,
+  "h": 1070,
+  "files": {
+   "webp1600": "202207-2-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-2-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/2-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/68-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-68-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202207-68-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-68-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/68-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/17-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-17-the-brickard-on-main-marion-oh",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202207-17-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-17-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/17-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/3-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpeg": {
+  "slug": "202206-3-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 960,
+  "h": 720,
+  "files": {
+   "webp800": "202206-3-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202206-3-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-3-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/3-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpeg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/40-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202206-40-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 800,
+  "h": 1203,
+  "files": {
+   "webp1600": "202206-40-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-40-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/40-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/16-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-16-the-brickard-on-main-marion-oh",
+  "w": 1070,
+  "h": 714,
+  "files": {
+   "webp800": "202207-16-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202207-16-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-16-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/16-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/59-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-59-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1038,
+  "h": 692,
+  "files": {
+   "webp800": "202207-59-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202207-59-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-59-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/59-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/06/2-The-Union-Event-Venue-in-Marion-OH.jpeg": {
+  "slug": "202206-2-the-union-event-venue-in-marion-oh",
+  "w": 500,
+  "h": 637,
+  "files": {
+   "webp1600": "202206-2-the-union-event-venue-in-marion-oh-1600.webp",
+   "fallback": "202206-2-the-union-event-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/06/2-The-Union-Event-Venue-in-Marion-OH.jpeg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/09/34-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202209-34-the-brickard-on-main-marion-oh",
+  "w": 1424,
+  "h": 821,
+  "files": {
+   "webp800": "202209-34-the-brickard-on-main-marion-oh-800.webp",
+   "webp1600": "202209-34-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202209-34-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/09/34-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/28-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-28-the-brickard-on-main-marion-oh",
+  "w": 800,
+  "h": 1200,
+  "files": {
+   "webp1600": "202207-28-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-28-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/28-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/23-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-23-the-brickard-on-main-marion-oh",
+  "w": 800,
+  "h": 1199,
+  "files": {
+   "webp1600": "202207-23-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-23-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/23-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/08/the-union-marion-OH.jpeg": {
+  "slug": "202208-the-union-marion-oh",
+  "w": 848,
+  "h": 1131,
+  "files": {
+   "webp1600": "202208-the-union-marion-oh-1600.webp",
+   "fallback": "202208-the-union-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/08/the-union-marion-OH.jpeg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2023/12/7M0A8767.jpg": {
+  "slug": "202312-7m0a8767",
+  "w": 1124,
+  "h": 800,
+  "files": {
+   "webp800": "202312-7m0a8767-800.webp",
+   "webp1600": "202312-7m0a8767-1600.webp",
+   "fallback": "202312-7m0a8767.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2023/12/7M0A8767.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/58-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-58-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 1174,
+  "h": 783,
+  "files": {
+   "webp800": "202207-58-the-brickyard-on-main-wedding-venue-in-marion-oh-800.webp",
+   "webp1600": "202207-58-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-58-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/58-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/55-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg": {
+  "slug": "202207-55-the-brickyard-on-main-wedding-venue-in-marion-oh",
+  "w": 713,
+  "h": 1069,
+  "files": {
+   "webp1600": "202207-55-the-brickyard-on-main-wedding-venue-in-marion-oh-1600.webp",
+   "fallback": "202207-55-the-brickyard-on-main-wedding-venue-in-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/55-The-Brickyard-on-Main-Wedding-Venue-in-Marion-OH.jpg",
+  "alpha": false
+ },
+ "https://brickyardonmain.com/wp-content/uploads/2022/07/32-the-brickard-on-main-marion-OH.jpg": {
+  "slug": "202207-32-the-brickard-on-main-marion-oh",
+  "w": 686,
+  "h": 1030,
+  "files": {
+   "webp1600": "202207-32-the-brickard-on-main-marion-oh-1600.webp",
+   "fallback": "202207-32-the-brickard-on-main-marion-oh.jpg"
+  },
+  "pages": [
+   "post"
+  ],
+  "alt": "",
+  "src": "https://brickyardonmain.com/wp-content/uploads/2022/07/32-the-brickard-on-main-marion-OH.jpg",
+  "alpha": false
+ }
+}
